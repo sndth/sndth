@@ -1,7 +1,5 @@
 <div align="center">
 
-# Some assembly required 😸
-
 ⚙️ C++ · 🐛 Bug hunting · 🎮 Game modding
 
 I build modding tools, patch old games, and chase bugs (especially in C++).

@@ -24,9 +24,3 @@ Patching old favorites through contributions to
 and [WidescreenFixesPack](https://github.com/ThirteenAG/WidescreenFixesPack).
 
 ---
-
-<div align="center">
-
-*It bothered me, so I patched it.*
-
-</div>
